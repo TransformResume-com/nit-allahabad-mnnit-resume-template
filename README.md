@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-allahabad-mnnit-resume-template?ref=github)
 
-![NIT Allahabad (MNNIT) Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20972-612f-75ec-934b-5ecef44398b7/1796186098971.webp)
+![NIT Allahabad (MNNIT) Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20972-612f-75ec-934b-5ecef44398b7/1796186098971.webp)
 
 [Download the sample PDF](nit-allahabad-mnnit-resume-template.pdf)
 
